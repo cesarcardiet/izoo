@@ -1,0 +1,1 @@
+Payment Failed<?php /**PATH C:\xampp\htdocs\probada\resources\views/payment_failed.blade.php ENDPATH**/ ?>
